@@ -33,4 +33,12 @@ Versions of the Modbus protocol exist for serial port and for Ethernet and other
 
 All eru tables are showing the most used parameters by default, you can see more attributes of the connection clicking the plus sign at the corner of the table.
 
-The first table column has an Action button. Once your connection are properly configured you can test your connection by clicking it...
+The first table column has an Action button. Once your connection are properly configured you can test your connection by clicking it.
+
+## Connections parameters
+* Group: Used to organize your devices in Eru by using the search bar.
+* Name: Used to customize your device name.
+* Type: Modbus TCP / Serial. Select is you wish to connect to devices that implement the Modbus TCP protocol or serial.
+* Enable: Used to ignore connect actions from the user or eru.
+* Timeout: Is the amount of time in milliseconds to wait for a response before treating it as a failure, after sending a request to the Modbus device.
+* Sampling: Select if you want to delay the sampling time for performance issues. 
